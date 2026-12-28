@@ -1,0 +1,57 @@
+{
+  "version": "free-water-1",
+  "records": {
+    "free-90": {
+      "valid": true,
+      "instance": "free-90",
+      "units": "kJ/mol of clusters",
+      "lower": "-4782.938589892780",
+      "upper": "-4782.938589892779",
+      "score": "-4782.938589892779",
+      "category": "challenge",
+      "file": null,
+      "sha256": "7fe18e0cb200e73728420f46868ba254841f1f429303486fca05288b8cf2fe1e",
+      "margin_kJ": "0.04",
+      "target_upper": "-4782.978589892780"
+    },
+    "free-123": {
+      "valid": true,
+      "instance": "free-123",
+      "units": "kJ/mol of clusters",
+      "lower": "-6662.868231323195",
+      "upper": "-6662.868231323194",
+      "score": "-6662.868231323194",
+      "category": "challenge",
+      "file": null,
+      "sha256": "af8f209ec45602ff5ca2a93f4fa8329add6dcd009a015c0fc2fbfede3215e5f7",
+      "margin_kJ": "0.05",
+      "target_upper": "-6662.918231323195"
+    },
+    "free-293": {
+      "valid": true,
+      "instance": "free-293",
+      "units": "kJ/mol of clusters",
+      "lower": "-16415.010634210707",
+      "upper": "-16415.010634210706",
+      "score": "-16415.010634210706",
+      "category": "challenge",
+      "file": null,
+      "sha256": "fff08fcb7176a2af408d05e5a8112cea652c31ec451e4aa2ed5daea971af7794",
+      "margin_kJ": "0.10",
+      "target_upper": "-16415.110634210707"
+    },
+    "free-600": {
+      "valid": true,
+      "instance": "free-600",
+      "units": "kJ/mol of clusters",
+      "lower": "-34373.329052162596",
+      "upper": "-34373.329052162594",
+      "score": "-34373.329052162594",
+      "category": "challenge",
+      "file": "references/free_600.json",
+      "sha256": "a0763e55de10d7597e2b27917af5efb4b62bfde3f25b4c0b1e810de27a7d610e",
+      "margin_kJ": "0.25",
+      "target_upper": "-34373.579052162596"
+    }
+  }
+}
